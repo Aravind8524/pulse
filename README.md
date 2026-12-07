@@ -11,10 +11,14 @@ cd backend && npm install && npm run dev     # http://localhost:3000
 npm test                                      # run the tests
 node scripts/e2e.mjs                          # ~2 min real-time smoke test vs. running server
 
+The client is an Expo (React Native) app created with `create-expo-app` (blank TypeScript template); the app code is in `mobile/App.tsx` and `mobile/api.ts`.
+
 # 2. client (new terminal)
 cd mobile && npm install
-EXPO_PUBLIC_API_URL=http://<YOUR-COMPUTER-LAN-IP>:3000 npx expo start
-# scan the QR with Expo Go. Android emulator: use http://10.0.2.2:3000
+# PowerShell:  $env:EXPO_PUBLIC_API_URL="http://<YOUR-COMPUTER-LAN-IP>:3000"
+# Mac/Linux:   export EXPO_PUBLIC_API_URL=http://<YOUR-COMPUTER-LAN-IP>:3000
+npx expo start
+# scan the QR code with Expo Go. Android emulator: use http://10.0.2.2:3000
 ```
 
 ## Test accounts (seeded)
