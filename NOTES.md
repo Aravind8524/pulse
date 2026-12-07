@@ -8,4 +8,4 @@
 5. Client shows only server values (elapsed/balance), polling once a second; heartbeat every 15s.
 
 ## One thing the AI got wrong that I fixed by hand
-TODO: <write your own, honest one after you review the code>
+The AI pinned the mobile app to Expo SDK 51, which didn't match the version of Expo Go on my phone, so the app wouldn't open. I fixed it by creating a fresh Expo app with create-expo-app, copying App.tsx and api.ts into it, and replacing the old mobile folder. The app code itself worked unchanged.
